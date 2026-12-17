@@ -1,5 +1,7 @@
 name: pipeline for Playwright test
 on:
+  schedule:
+    -cron
   push:
     branches: [ main ]
 
