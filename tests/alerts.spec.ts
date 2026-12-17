@@ -12,7 +12,6 @@ test('alert', async ({ page }) => {
 
   });
   await page.locator("button[onclick='jsAlert()']").click();
-
   await page.close();
 });
 
