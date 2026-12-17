@@ -11,5 +11,5 @@ test('click', async ({ page }) => {
    await page.locator('[id="click_area"]').click({button: 'right'});
   await expect(page.locator('[id="click_type"]')).toHaveText('Right-Click');
 
-await page.close();
+  await page.close();
 });
